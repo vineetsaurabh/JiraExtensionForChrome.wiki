@@ -2,10 +2,15 @@ You may add this extension in your chrome from Chrome store.
 
 [CLICK HERE TO GET CHROME EXTENSION](https://chrome.google.com/webstore/detail/technia-jira-extension/nkdpgdplcmfecmckomfhbnppfmaehjfg?hl=en-US&gl=IN)
 
+![](https://github.com/vineetsaurabh/JiraExtensionForChrome/blob/master/docs/image/TechniaTranscatJiraExtension_ChromeStore.png)
 
-Functionalities :-
+
+![](https://github.com/vineetsaurabh/JiraExtensionForChrome/blob/master/docs/image/ChromeExtension.png)
 
 
+## Functionalities :-
+
+![](https://github.com/vineetsaurabh/JiraExtensionForChrome/blob/master/docs/image/TechniaTranscatJiraExtensionChrome%20-Demo.png)
 
 
 1. ### TVC-XXXX :  
